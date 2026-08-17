@@ -1,0 +1,36 @@
+# Root .gitignore for AI Email Assistant project
+
+# Maven / Java
+**/target/
+**/.idea/
+**/.settings/
+**/.classpath
+**/.project
+**/*.class
+**/*.jar
+**/*.war
+**/*.ear
+**/*.log
+.mvn/wrapper/maven-wrapper.jar
+
+# Node / React
+**/node_modules/
+**/dist/
+**/.env
+**/.env.local
+**/.env.*.local
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/.pnpm-debug.log*
+
+# OS / IDE
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

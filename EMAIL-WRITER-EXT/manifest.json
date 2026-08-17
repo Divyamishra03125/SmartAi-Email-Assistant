@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "AI Email Writer",
+  "version": "1.0",
+  "description": "Generate AI-powered email replies directly in Gmail using Gemini AI.",
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://mail.google.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
